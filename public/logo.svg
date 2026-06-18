@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">Predict Postmortem League logo</title>
+  <desc id="desc">Minimal logo: trophy and postmortem check.</desc>
+  <rect width="96" height="96" rx="24" fill="#422006"/>
+  <g fill="none" stroke="#fbbf24" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="22" y="28" width="22" height="22" rx="5"/><rect x="52" y="46" width="22" height="22" rx="5"/><path d="M44 39h12M40 50l14 8"/>
+  </g>
+</svg>
